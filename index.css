@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+.header{
+    display: flex;
+    justify-content: space-between;
+
+} 
+.nav-items{
+    display:flex;
+}
+.logo{
+   width:150px;
+
+}
+.nav-items>ul{
+    display:flex;
+    list-style-type: none;
+
+}
+.nav-items>ul>li{
+     padding:10px;
+     color:red; 
+}
+.nav-items>ul>li:hover{
+     padding:10px; 
+     cursor:pointer;
+}
+.res-card{
+    /* width:200px;
+    border:1px solid black;
+    background-color: #f0f0f0;
+     margin:5px;  */
+      width: 180px;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: #fff;
+  transition: transform 0.3s ease;
+  font-size: medium;
+
+} 
+.res-card:hover{
+    border:3px solid black;
+    cursor:pointer;
+    background-color: antiquewhite;
+
+}
+.res-container{
+     display :flex;
+     flex-wrap:wrap;
+}
+.search{
+    padding:3 px; 
+}
+.res-logo{
+  
+    width:190; 
+}
+
+
+.filter-btn,.all {
+  pointer-events: auto;
+  opacity: 1;
+  display: inline-block;
+  cursor: pointer;
+  padding: 10px 20px;
+  background-color: #007BFF; /* Bootstrap blue */
+  color: #fff;
+  border: none;
+  padding-left: 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-left: 10px;
+}
+
+.filter-btn,.all:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.filter-btn:active {
+  transform: scale(0.98);
+}
+
+.all:active {
+  transform: scale(0.98);
+}
+
+.name-res {
+    font-size: 15px;
+    font-weight: bolder;
+    color: #333;
+    margin-bottom: 4px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.cuisine, .delivery-time,.starred-text {
+    font-size: 12px;
+    font-weight: normal;
+    color:black;
+    margin-bottom: 2px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.starred-text::before {
+    content: "★ ";
+    color: blue;
+    font-weight: bolder;
+    font-size: 13px;
+    margin-right: 4px;
+}
+
+.delivery-time::before {
+    content: " 🚴";
+    font-size: 12px;
+    margin-left: 4px;
+}
+.login-button {
+  margin-right: 1rem; /* Right margin */
+  padding: 10px 20px;
+  background: linear-gradient(to right, #6366f1, #8b5cf6); /* Indigo to purple */
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+      height: 50px;
+    margin-top: 5px;
+}
+
+.login-button:hover {
+  background: linear-gradient(to right, #7c3aed, #4f46e5); /* Darker gradient */
+  transform: scale(1.05); /* Zoom effect */
+}
+
+.login-button:active {
+  transform: scale(0.98); /* Slight shrink on click */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+
+
